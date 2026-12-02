@@ -339,6 +339,17 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 </div>
 </section>
 </main>
+<section class="content" id="size-guides">
+<h2>Exact photo &amp; image sizes</h2>
+<p>Need the exact size for an application or a platform? These guides list every size, with a free maker for each one.</p>
+<div class="grid">
+<div class="feat"><div class="ic">🪪</div><h3><a href="passport-photo-sizes.html">Passport &amp; Visa Photo Sizes by Country</a></h3><p>Official photo sizes for passports, visas and ID cards, country by country.</p></div>
+<div class="feat"><div class="ic">📝</div><h3><a href="exam-photo-sizes.html">Exam Photo &amp; Signature Sizes</a></h3><p>Exact photo and signature sizes for SSC, UPSC, IBPS, SBI, RBI, railway and entrance exams.</p></div>
+<div class="feat"><div class="ic">📱</div><h3><a href="social-media-image-sizes.html">Social Media Image Sizes</a></h3><p>Post, story, cover and profile sizes for Instagram, Facebook, YouTube, LinkedIn, X, TikTok, Pinterest and Discord.</p></div>
+<div class="feat"><div class="ic">🗜️</div><h3><a href="compress-image-sizes.html">Compress Image to Any Size (KB)</a></h3><p>Every compression target from 10 KB to 2 MB, for JPG, PNG, WebP and more.</p></div>
+</div>
+</section>
+
 <section class="content">
 <h2>작동 방식</h2>
 <p>이미지는 기기를 절대 벗어나지 않아요. 파일을 추가하면, 브라우저는 로컬로 디코딩해요 — 사진에 저장된 방향을 적용해 — 허용하는 크기로 캔버스에 그려요: 선택 사항인 최대 너비와 높이로 상한이 정해지고, 종횡비는 항상 보존돼요. 그 다음 캔버스는 선택한 형식으로 다시 인코딩돼요. JPG와 WebP는 품질 슬라이더(5–100%, 기본값 82%로 설정)를 사용하고, PNG는 품질 설정 없이 무손실로 쓰여요. 대신 목표 크기를 설정하면, 도구는 먼저 92% 품질로 인코딩한 뒤 5%와 92% 사이에서 이진 탐색을 실행해 제한 아래에 맞는 가장 높은 품질을 찾아요. 가장 낮은 품질조차 너무 크면, 파일이 맞을 때까지 크기를 한 번에 15%씩 단계별로 줄여요. 조정할 품질 설정이 없는 PNG 목표에서는, 대신 크기를 20% 단계로 줄여요. 모든 출력은 새로운 다시 인코딩이므로, 원본 파일의 메타데이터는 가져와지지 않아요. 완성된 이미지는 하나씩 다운로드하거나 모두 함께 ZIP 파일로 다운로드할 수 있어요.</p>
@@ -368,9 +379,9 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Copied!';setTimeout(function(){b.textContent='임베드 코드 복사';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
 <footer class="site"><div class="wrap"><p><strong>Loona Image Compressor</strong> — 온라인 무료 이미지 압축기 — 업로드 없음, 회원가입 없음, 워터마크 없음. 모든 이미지는 브라우저에서 비공개로 처리돼요. 어떤 서버에도 업로드되지 않아요.</p>
-<p>더 많은 무료 Loona 도구: <a href="https://qr.loonaautomation.com/">Loona QR Codes — 무료 QR 코드 생성기</a></p>
+<p>더 많은 무료 Loona 도구: <a href="https://qr.loonaautomation.com/">Loona QR Codes — 무료 QR 코드 생성기</a> <a href="https://pdf.loonaautomation.com/ko/">Loona PDF Tools</a> <a href="https://calculators.loonaautomation.com/ko/">Loona Calculators</a></p>
 <p class="small">문의: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p>
-<p class="small">제작: <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor. 개인 및 상업 목적으로 자유롭게 사용할 수 있어요.</p></div></footer>
+<p class="small">제작: <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor. 개인 및 상업 목적으로 자유롭게 사용할 수 있어요.</p></div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 4px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/ko/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — more free tools</a> · <a href="https://pdf.loonaautomation.com/ko/" style="color:#cfe0d6;text-decoration:underline">Loona PDF Tools</a> · <a href="https://qr.loonaautomation.com/ko/" style="color:#cfe0d6;text-decoration:underline">Loona QR Codes</a> · <a href="https://calculators.loonaautomation.com/ko/" style="color:#cfe0d6;text-decoration:underline">Loona Calculators</a></div></footer>
 
 <dialog id="cmpDialog">
 <h3 style="margin:0 0 4px;color:var(--teal)">전 / 후</h3>
