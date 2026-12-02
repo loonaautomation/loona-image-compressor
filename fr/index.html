@@ -338,6 +338,17 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 </div>
 </section>
 </main>
+<section class="content" id="size-guides">
+<h2>Exact photo &amp; image sizes</h2>
+<p>Need the exact size for an application or a platform? These guides list every size, with a free maker for each one.</p>
+<div class="grid">
+<div class="feat"><div class="ic">🪪</div><h3><a href="passport-photo-sizes.html">Passport &amp; Visa Photo Sizes by Country</a></h3><p>Official photo sizes for passports, visas and ID cards, country by country.</p></div>
+<div class="feat"><div class="ic">📝</div><h3><a href="exam-photo-sizes.html">Exam Photo &amp; Signature Sizes</a></h3><p>Exact photo and signature sizes for SSC, UPSC, IBPS, SBI, RBI, railway and entrance exams.</p></div>
+<div class="feat"><div class="ic">📱</div><h3><a href="social-media-image-sizes.html">Social Media Image Sizes</a></h3><p>Post, story, cover and profile sizes for Instagram, Facebook, YouTube, LinkedIn, X, TikTok, Pinterest and Discord.</p></div>
+<div class="feat"><div class="ic">🗜️</div><h3><a href="compress-image-sizes.html">Compress Image to Any Size (KB)</a></h3><p>Every compression target from 10 KB to 2 MB, for JPG, PNG, WebP and more.</p></div>
+</div>
+</section>
+
 <section class="content">
 <h2>Comment ça marche</h2>
 <p>Votre image ne quitte jamais votre appareil. Quand vous ajoutez un fichier, le navigateur le décode localement — en appliquant l'orientation enregistrée dans la photo — et le dessine sur un canevas à la taille que vous autorisez : plafonnée par la largeur et la hauteur maximales optionnelles, avec le rapport d'aspect toujours préservé. Le canevas est ensuite réencodé dans le format de votre choix. Le JPG et le WebP utilisent le curseur de qualité (5–100 %, réglé à 82 % par défaut), tandis que le PNG est écrit sans perte, sans réglage de qualité. Si vous définissez plutôt une taille cible, l'outil encode d'abord à 92 % de qualité, puis exécute une recherche binaire entre 5 % et 92 % pour trouver la qualité la plus élevée qui tient encore sous votre limite ; si même la qualité la plus basse est trop grande, il réduit les dimensions de 15 % à la fois jusqu'à ce que le fichier tienne. Pour une cible PNG, où il n'y a aucun réglage de qualité à ajuster, il réduit les dimensions par pas de 20 % à la place. Comme chaque sortie est un réencodage frais, les métadonnées du fichier d'origine ne sont pas transportées. Les images finies peuvent être téléchargées une par une ou toutes ensemble comme un fichier ZIP.</p>
@@ -367,9 +378,9 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copier le code d\'intégration';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
 <footer class="site"><div class="wrap"><p><strong>Loona Image Compressor</strong> — Compresseur d'images en ligne gratuit — Sans envoi, sans inscription, sans filigrane. Chaque image est traitée en privé dans votre navigateur ; rien n'est envoyé à un serveur.</p>
-<p>Plus d'outils Loona gratuits : <a href="https://qr.loonaautomation.com/">Loona QR Codes — Générateur de codes QR gratuit</a></p>
+<p>Plus d'outils Loona gratuits : <a href="https://qr.loonaautomation.com/">Loona QR Codes — Générateur de codes QR gratuit</a> <a href="https://pdf.loonaautomation.com/fr/">Loona PDF Tools</a> <a href="https://calculators.loonaautomation.com/fr/">Loona Calculators</a></p>
 <p class="small">Contact : <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p>
-<p class="small">Créé par <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor. Libre d'utilisation à des fins personnelles et commerciales.</p></div></footer>
+<p class="small">Créé par <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor. Libre d'utilisation à des fins personnelles et commerciales.</p></div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 4px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — more free tools</a> · <a href="https://pdf.loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona PDF Tools</a> · <a href="https://qr.loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona QR Codes</a> · <a href="https://calculators.loonaautomation.com/fr/" style="color:#cfe0d6;text-decoration:underline">Loona Calculators</a></div></footer>
 
 <dialog id="cmpDialog">
 <h3 style="margin:0 0 4px;color:var(--teal)">Avant / Après</h3>
