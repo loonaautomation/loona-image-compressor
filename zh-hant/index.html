@@ -339,6 +339,17 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 </div>
 </section>
 </main>
+<section class="content" id="size-guides">
+<h2>Exact photo &amp; image sizes</h2>
+<p>Need the exact size for an application or a platform? These guides list every size, with a free maker for each one.</p>
+<div class="grid">
+<div class="feat"><div class="ic">🪪</div><h3><a href="passport-photo-sizes.html">Passport &amp; Visa Photo Sizes by Country</a></h3><p>Official photo sizes for passports, visas and ID cards, country by country.</p></div>
+<div class="feat"><div class="ic">📝</div><h3><a href="exam-photo-sizes.html">Exam Photo &amp; Signature Sizes</a></h3><p>Exact photo and signature sizes for SSC, UPSC, IBPS, SBI, RBI, railway and entrance exams.</p></div>
+<div class="feat"><div class="ic">📱</div><h3><a href="social-media-image-sizes.html">Social Media Image Sizes</a></h3><p>Post, story, cover and profile sizes for Instagram, Facebook, YouTube, LinkedIn, X, TikTok, Pinterest and Discord.</p></div>
+<div class="feat"><div class="ic">🗜️</div><h3><a href="compress-image-sizes.html">Compress Image to Any Size (KB)</a></h3><p>Every compression target from 10 KB to 2 MB, for JPG, PNG, WebP and more.</p></div>
+</div>
+</section>
+
 <section class="content">
 <h2>它如何工作</h2>
 <p>您的圖片絕不會離開您的裝置。當您新增檔案時，瀏覽器在本地解碼它 — 應用照片中儲存的方向 — 並以您允許的大小將其繪製到畫布上：受可選的最大寬度和高度限制，縱橫比始終保持。然後畫布以您選擇的格式重新編碼。JPG 和 WebP 使用質量滑塊（5–100%，預設為 82%），而 PNG 無損地寫入，沒有質量設定。如果您改為設定目標大小，本工具首先以 92% 質量編碼，然後在 5% 和 92% 之間執行二分搜尋，以找到仍適合您限制的最高質量；如果即使是最低質量也太大，它會一次將尺寸減小 15%，直到檔案適合。對於 PNG 目標，沒有質量設定可以調整時，它改為以 20% 步長縮小尺寸。因為每個輸出都是全新的重新編碼，原始檔案的後設資料不會被帶過去。完成的圖片可以逐個下載，或一起作為 ZIP 檔案下載。</p>
@@ -368,9 +379,9 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Copied!';setTimeout(function(){b.textContent='複製嵌入程式碼';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
 <footer class="site"><div class="wrap"><p><strong>Loona 圖片壓縮器</strong> — 免費線上圖片壓縮器 — 無上傳、無註冊、無水印。每張圖片都在您的瀏覽器中私密處理；什麼都不上傳到伺服器。</p>
-<p>更多免費 Loona 工具： <a href="https://qr.loonaautomation.com/">Loona QR Codes — 免費 QR 碼生成器</a></p>
+<p>更多免費 Loona 工具： <a href="https://qr.loonaautomation.com/">Loona QR Codes — 免費 QR 碼生成器</a> <a href="https://pdf.loonaautomation.com/zh-hant/">Loona PDF Tools</a> <a href="https://calculators.loonaautomation.com/zh-hant/">Loona Calculators</a></p>
 <p class="small">聯絡方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p>
-<p class="small">製作者 <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor。可免費用於個人和商業用途。</p></div></footer>
+<p class="small">製作者 <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor。可免費用於個人和商業用途。</p></div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 4px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — more free tools</a> · <a href="https://pdf.loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona PDF Tools</a> · <a href="https://qr.loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona QR Codes</a> · <a href="https://calculators.loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona Calculators</a></div></footer>
 
 <dialog id="cmpDialog">
 <h3 style="margin:0 0 4px;color:var(--teal)">之前 / 之後</h3>

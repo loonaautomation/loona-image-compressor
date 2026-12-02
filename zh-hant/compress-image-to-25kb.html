@@ -157,6 +157,7 @@ img.preview{max-width:100%;border:1px solid var(--line);border-radius:8px;backgr
 <script>
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Copied!';setTimeout(function(){b.textContent='複製嵌入程式碼';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
+<section class="by-format"><h2>Compress to 25 KB by format</h2><p>Working with a specific file format? Compress it to the same target size: <a href="compress-jpg-to-25kb.html">Compress JPG to 25 KB</a> &middot; <a href="compress-png-to-25kb.html">Compress PNG to 25 KB</a> &middot; <a href="compress-webp-to-25kb.html">Compress WebP to 25 KB</a></p></section>
 </main>
 <footer class="site"><div class="wrap">
 <p><strong>Loona 照片工具</strong> — Loona Automation 的免費線上照片工具。每個工具都在您的瀏覽器中私密執行；您的照片絕不會上傳到伺服器。</p>
@@ -164,7 +165,7 @@ img.preview{max-width:100%;border:1px solid var(--line);border-radius:8px;backgr
 <p><a href="https://qr.loonaautomation.com/">Loona QR Codes</a><a href="https://pdf.loonaautomation.com/">Loona PDF Tools</a><a href="https://calculators.loonaautomation.com/">Loona Calculators</a><a href="https://loonaautomation.com/">所有 Loona 工具</a></p>
 <p class="small">聯絡方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p>
 <p class="small">製作者 <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Automation。可免費用於個人和商業用途。</p>
-</div></footer>
+</div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 4px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — more free tools</a> · <a href="https://pdf.loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona PDF Tools</a> · <a href="https://qr.loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona QR Codes</a> · <a href="https://calculators.loonaautomation.com/zh-hant/" style="color:#cfe0d6;text-decoration:underline">Loona Calculators</a></div></footer>
 <script>
 /*LOONA-CORE-START*/
 var TARGET_SEARCH={startQuality:0.92,lowQuality:0.05,searchSteps:8,downscaleFactor:0.85,downscaleSteps:6,downscaleQuality:0.7};
