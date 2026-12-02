@@ -329,6 +329,17 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 </div>
 </section>
 </main>
+<section class="content" id="size-guides">
+<h2>Exact photo &amp; image sizes</h2>
+<p>Need the exact size for an application or a platform? These guides list every size, with a free maker for each one.</p>
+<div class="grid">
+<div class="feat"><div class="ic">🪪</div><h3><a href="passport-photo-sizes.html">Passport &amp; Visa Photo Sizes by Country</a></h3><p>Official photo sizes for passports, visas and ID cards, country by country.</p></div>
+<div class="feat"><div class="ic">📝</div><h3><a href="exam-photo-sizes.html">Exam Photo &amp; Signature Sizes</a></h3><p>Exact photo and signature sizes for SSC, UPSC, IBPS, SBI, RBI, railway and entrance exams.</p></div>
+<div class="feat"><div class="ic">📱</div><h3><a href="social-media-image-sizes.html">Social Media Image Sizes</a></h3><p>Post, story, cover and profile sizes for Instagram, Facebook, YouTube, LinkedIn, X, TikTok, Pinterest and Discord.</p></div>
+<div class="feat"><div class="ic">🗜️</div><h3><a href="compress-image-sizes.html">Compress Image to Any Size (KB)</a></h3><p>Every compression target from 10 KB to 2 MB, for JPG, PNG, WebP and more.</p></div>
+</div>
+</section>
+
 <section class="content">
 <h2>How it works</h2>
 <p>Your image never leaves your device. When you add a file, the browser decodes it locally — applying the orientation saved in the photo — and draws it onto a canvas at the size you allow: capped by the optional maximum width and height, with the aspect ratio always preserved. The canvas is then re-encoded in your chosen format. JPG and WebP use the quality slider (5–100%, set to 82% by default), while PNG is written losslessly, without a quality setting. If you set a target size instead, the tool first encodes at 92% quality and then runs a binary search between 5% and 92% to find the highest quality that still fits under your limit; if even the lowest quality is too large, it steps the dimensions down by 15% at a time until the file fits. For a PNG target, where there is no quality setting to adjust, it shrinks the dimensions in 20% steps instead. Because every output is a fresh re-encode, the original file&rsquo;s metadata is not carried over. Finished images can be downloaded one by one or all together as a ZIP file.</p>
@@ -358,9 +369,9 @@ dialog::backdrop{background:rgba(4,25,31,.65)}
 (function(){var b=document.getElementById('loonaEmbedBtn'),t=document.getElementById('loonaEmbedCode');if(!b||!t)return;b.addEventListener('click',function(){var done=function(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy embed code';},2000);};var fallback=function(){t.removeAttribute('readonly');t.select();try{document.execCommand('copy');}catch(e){}t.setAttribute('readonly','');done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value).then(done,fallback);}else{fallback();}});})();
 </script>
 <footer class="site"><div class="wrap"><p><strong>Loona Image Compressor</strong> — Free Online Image Compressor — No Upload, No Signup, No Watermark. Every image is processed privately in your browser; nothing is uploaded to a server.</p>
-<p>More free Loona tools: <a href="https://qr.loonaautomation.com/">Loona QR Codes — Free QR Code Generator</a></p>
+<p>More free Loona tools: <a href="https://qr.loonaautomation.com/">Loona QR Codes — Free QR Code Generator</a> <a href="https://pdf.loonaautomation.com/en-gb/">Loona PDF Tools</a> <a href="https://calculators.loonaautomation.com/en-gb/">Loona Calculators</a></p>
 <p class="small">Contact: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></p>
-<p class="small">Made by <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor. Free to use for personal and commercial purposes.</p></div></footer>
+<p class="small">Made by <a href="https://github.com/loonaautomation">Loona Automation</a> · © 2026 Loona Image Compressor. Free to use for personal and commercial purposes.</p></div><div class="loona-more-tools" style="text-align:center;padding:14px 16px 4px;font-size:.93rem;line-height:2;color:#cfe0d6">More Loona tools: <a href="https://loonaautomation.com/en-gb/" style="color:#cfe0d6;text-decoration:underline">Loona Automation — more free tools</a> · <a href="https://pdf.loonaautomation.com/en-gb/" style="color:#cfe0d6;text-decoration:underline">Loona PDF Tools</a> · <a href="https://qr.loonaautomation.com/en-gb/" style="color:#cfe0d6;text-decoration:underline">Loona QR Codes</a> · <a href="https://calculators.loonaautomation.com/en-gb/" style="color:#cfe0d6;text-decoration:underline">Loona Calculators</a></div></footer>
 
 <dialog id="cmpDialog">
 <h3 style="margin:0 0 4px;color:var(--teal)">Before / After</h3>
